@@ -1,5 +1,6 @@
 GEM
   remote: https://rubygems.org/
+  remote: https://patch.socket.dev/patch-registry/gem/5a4c24b1-c222-4a61-942e-0ba3f88d9196/c1930f1c-8f2e-4345-9239-a1dead4e8962/
   specs:
     activesupport (4.2.10)
       i18n (~> 0.7)
@@ -285,6 +286,7 @@ DEPENDENCIES
   jekyll-algolia
   jekyll-contentblocks
   jekyll-feed (~> 0.6)
+  kramdown (= 1.17.0)!
   minima (~> 2.0)
   tzinfo-data
 
